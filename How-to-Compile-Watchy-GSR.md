@@ -46,7 +46,7 @@ For both PlatformIO and Arduino, if you plan to use Arduino ESP32 Board versions
 
 # VERSION 1.4.7F CHANGES
 
-V3:  There is a new version V3, which as of writing, I do not have, but I have partial information and have made hopefully the necessary changes to get this to compile for it.  Double check the Compile Settings if using Arduino, a hopeful platformioV3.ini has to be renamed to platformio.ini before you compile, sadly, there isn't any easy way to do this with that software.
+V3:  There is a new Watchy version V3.  Double check the Compile Settings if using Arduino, PlatformIO will have no issues so long as you tell it in the drop down, what Watchy version you are using.
 
 # VERSION 1.4.3+ CHANGES
 
