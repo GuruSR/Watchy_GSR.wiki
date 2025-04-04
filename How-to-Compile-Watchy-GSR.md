@@ -1,5 +1,3 @@
-# How to Compile Watchy GSR
-
 ## In order to compile this you need:
 
 *   Arduino Libraries (included with Arduino install)
