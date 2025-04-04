@@ -1,0 +1,3 @@
+**How to make your own WatchFace AddOn**
+
+First thing you need to do is to download the EmptyAddOn.h from the Addons folder and follow the commented instructions within, once you've done so, you merely include your newly created AddOn.h into your GSR.ino (after the first include) and compile.  If all goes well, your new WatchFace AddOn will be in the list of Styles in the Options menu.  AddOns are not limited to 1 WatchFace Style per file, you can create multiple styles in 1 file, instructions on how to do this are in the EmptyAddOn.h file.  For Game AddOns, see the EmptyGameAddOn.h, which has the same information with more for setting up a "basic game".
