@@ -1,0 +1,1 @@
+[Compiling Watchy GSR](https://github.com/GuruSR/Watchy_GSR/wiki/How-to-Compile-Watchy-GSR)
