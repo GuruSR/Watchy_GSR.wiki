@@ -20,7 +20,7 @@
 
 *   The currently a limit of 96 AddOns is present, sadly, there isn't sufficient RTC memory to add too many more without sacrificing space available for other things.
 
-## **Weather Addition:
+## **Weather Addition:**
 
 Also included in the Watchface Addons folder is WeatherIcons.h to be used with WatchFace AddOns, as it has a function: `const unsigned char* getWeatherIcon(uint16_t Condition, bool Small = false)` that will return the weather icon from the OWM's current Conditions value which you supply from the WeatherData retrieved once Watchy_GSR has retrieved data, if one isn't found a nullptr is returned, so make sure you don't directly set that icon in a display.drawBitmap or unexpected results can happen.  Setting the bool Small to true will give versions capable of sitting over top of the Status area of Watchy_GSR.  There is also a second `function const unsigned char* getTemperatureScaleIcon(bool Metric, bool Small)` that will return the requested Temperature Scale Icon (used right after the temperature to show either °F or °C).
 
