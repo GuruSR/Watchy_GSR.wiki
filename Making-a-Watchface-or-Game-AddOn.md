@@ -1,13 +1,15 @@
 ## **How to make your own WatchFace or Game AddOn**
 
 0. If you haven't read the [Compiling Watchy_GSR](https://github.com/GuruSR/Watchy_GSR/wiki/How-to-Compile-Watchy-GSR), please do so first.
-1. Go into the Watchface Addons folder and download EmptyAddOn.h or EmptyGameAddOn.h
-2. Read the instructions inside the file.
-3. Follow the commented instructions inside the file.
-4. Save the file and rename it to a new name as the file suggests.
-5. #include your newly created AddOn.h into your GSR.ino file, after the first #include in GSR.ino
-6. Compile.
-7. If all went well, the compile would have succeeded.  Your renamed AddOn will show up in the Watchy when it is uploaded.  For Watchfaces, you need to visit the [User Manual](https://github.com/GuruSR/Watchy_GSR/wiki/User-Manual) to see how to change Watchfaces and where to find the Game AddOn.
+1. **DON'T FORK This Repository!**  AddOns do not require a fork, they are standalone additions and shouldn't require changes in GSR.ino.
+2. Go into the Watchface Addons folder and download EmptyAddOn.h or EmptyGameAddOn.h
+3. Place the downloaded file in the same folder as GSR.ino.
+4. **Read ALL of** the commented instructions inside the file.
+5. **Follow ALL of** the commented instructions inside the file.
+6. Save the file and rename it to a new name as the commented instructions in the file suggests.
+7. #include your newly created AddOn.h into your GSR.ino file, after the first #include in GSR.ino
+8. Compile.
+9. If all went well, the compile would have succeeded.  Your renamed AddOn will show up in the Watchy when it is uploaded.  For Watchfaces, you need to visit the [User Manual](https://github.com/GuruSR/Watchy_GSR/wiki/User-Manual) to see how to change Watchfaces and where to find the Game AddOn.
 
 
 ### **General Notes:**
