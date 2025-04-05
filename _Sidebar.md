@@ -1,4 +1,5 @@
 [Wiki Home](https://github.com/GuruSR/Watchy_GSR/wiki)\
+[Watchy V3 (2024)](https://github.com/GuruSR/Watchy_GSR/wiki/Watchy-V3-(2024))\
 [Repo Layout](https://github.com/GuruSR/Watchy_GSR/wiki/Repo-Layout)\
 [No Compiling Required](https://github.com/GuruSR/Watchy_GSR/wiki/Uploading-pre%E2%80%90compiled-OTA-binaries)\
 [Compiling Watchy_GSR](https://github.com/GuruSR/Watchy_GSR/wiki/How-to-Compile-Watchy-GSR)\
