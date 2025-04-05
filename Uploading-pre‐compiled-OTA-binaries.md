@@ -1,17 +1,17 @@
-## The Bin file contains files necessary for uploading the firmware's current version:
+## The Bin folder contains files necessary for uploading the firmware's current version:
 
 ### Regular OTA:
 
-&nbsp;&nbsp;&nbsp;&nbsp;Watchy Versions 1.0 to 2.0: GSR.ino.esp32.bin<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Watchy Version 3.0 ONLY:&nbsp;&nbsp; GSR.ino.esp32s3.bin
+&nbsp;&nbsp;&nbsp;&nbsp;Watchy Versions 1.0 to 2.0: `GSR.ino.esp32.bin`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Watchy Version 3.0 ONLY:&nbsp;&nbsp; `GSR.ino.esp32s3.bin`
 
 &nbsp;&nbsp;&nbsp;&nbsp;OTA Bin files are used by Watchy GSR's OTA Website, where you can upload future bin files directly to the Watchy (over WiFi).
 
 
 ### Merged Bin File for full upload:
 
-&nbsp;&nbsp;&nbsp;&nbsp;Watchy Versions 1.0 to 2.0: GSR.ino.esp32.merged.bin<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Watchy Version 3.0 ONLY:&nbsp;&nbsp;GSR.ino.esp32s3.merged.bin
+&nbsp;&nbsp;&nbsp;&nbsp;Watchy Versions 1.0 to 2.0: `GSR.ino.esp32.merged.bin`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Watchy Version 3.0 ONLY:&nbsp;&nbsp; `GSR.ino.esp32s3.merged.bin`
 
 
 ## To use OTA Bin files above:
