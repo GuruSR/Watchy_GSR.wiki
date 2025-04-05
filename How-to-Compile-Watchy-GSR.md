@@ -13,7 +13,7 @@
 *   [StableBMA](https://github.com/GuruSR/StableBMA/archive/refs/tags/1.6.0.zip)
 *   [Olson2POSIX](https://github.com/GuruSR/Olson2POSIX/archive/refs/tags/1.5.zip)
 *   [PCF8563 library](https://github.com/GuruSR/Older_Rtc_Pcf8563/archive/refs/tags/final.zip)
-*   [BMA423 Library](https://github.com/5ba719d9-100e-4df6-9055-15354beee319)
+*   [BMA423 Library](https://github.com/GuruSR/Watchy_GSR/blob/35a805d068a76dc9a9e866a05d670c214f567278/lib/bma423.zip)
 
 ## For Arduino users:
    You will need to click on the links, download the .zip file, using the Sketch Menu -> Include Library -> Add .Zip Library and pick each one after it is downloaded to include those libraries.  Any libraries without a link, you can search for the library in the Library Manager (icon on the left of UI).
