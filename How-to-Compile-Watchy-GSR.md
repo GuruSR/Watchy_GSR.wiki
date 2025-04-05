@@ -20,12 +20,12 @@
 
 ### ESP32 Board Versions:
 
-For Watchy 3.0, use the latest Arduino ESP32 Boards version.  You will need the [Latest ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/#manual-installation).
-For 1.0 to 2.0, use Arduino ESP32 Boards version 2.0.17.
+For Watchy 3.0, use the latest Arduino ESP32 Boards version.  You will need the [Latest ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/#manual-installation).\
+For Watchy 1.0 to 2.0, use Arduino ESP32 Boards version 2.0.17 or higher, but not above version 2.
 
 **MUST READ**
 
-Watchy GSR offers OTA, in order for that to work, your Arduino compile setup should have the partitions set for MIN_SPIFFS (V1 to V2) or 8M with spiffs (V3), not anything else, if compiled with HUGE, no OTA will be offered.
+Watchy GSR offers OTA, in order for that to work, your Arduino compile setup should have the partitions set for MIN_SPIFFS (V1 to V2) or 8M with spiffs (V3), not anything else, if compiled with HUGE, no OTA will be offered.  Below is the Arduino IDE settings for the Watchy versions.
 
 ![Arduino Compiler Settings](https://github.com/GuruSR/Watchy_GSR/blob/master/Images/Compile%20Settings.PNG)
 <BR>
@@ -42,6 +42,7 @@ If you git the project completely, you can compile after selecting the proper ve
 # WATCH V3.0 (2024) OWNERS READ THIS!
 
 For both PlatformIO and Arduino, if you plan to use Arduino ESP32 Board versions starting at 3.0.2 and above, you **MUST** update to the [Latest ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/#manual-installation).
+To ensure you know how to setup your Watchy V3 for uploading a compiled firmware change, you really should read [Watchy V3 (2024)](https://github.com/GuruSR/Watchy_GSR/wiki/Watchy-V3-(2024)) first.
 
 
 # VERSION 1.4.7F CHANGES
