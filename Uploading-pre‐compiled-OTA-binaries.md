@@ -14,7 +14,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Watchy Version 3.0 ONLY:&nbsp;&nbsp; `GSR.ino.esp32s3.merged.bin`
 
 
-## To use OTA Bin files above:
+## To use OTA Bin files:
 1. With Watchy GSR, go to Options -> OTA Website.
 2. Browse to the OTA Website, you can select to Upload Firmware.
 3. Select the downloaded bin for your Watchy version.
