@@ -1,4 +1,4 @@
-## In order to compile this you need:
+## In order to compile this you need (Arduino users only, PlatformIO is automatic):
 
 *   Arduino Libraries (included with Arduino install)
 *   ArduinoOTA
