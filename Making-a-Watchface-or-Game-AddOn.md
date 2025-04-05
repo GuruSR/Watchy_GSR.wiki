@@ -53,3 +53,6 @@ Default Watchy_GSR example of InsertDrawWeather (this works for using the drawSt
     display.drawBitmap(X, Y - 8, Ico, 13, 10, (Design.Status.Inverted ? BackColor() : ForeColor()), (Design.Status.Inverted ? ForeColor() : BackColor()));
   }
 ```
+## **Coding more for your Watchface:**
+
+There are a large selection of functions inside Watchy_GSR.cpp for you to use with your Watchface, visiting [Coding Info](https://github.com/GuruSR/Watchy_GSR/wiki/Coding-Information) will give you an insight to the entire Watchface setup and operation as well as functions that offer up various functionality.
