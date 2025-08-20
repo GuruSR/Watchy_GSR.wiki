@@ -44,7 +44,7 @@
 7. Use the command in 10 to flash the firmware, be sure to note the \[\] & \(\) segments to fill them with the necessary information.
 8. Remove the `[s3]` section if you don't have an V3 Watchy and you're not using esptool.py `[.py]`.
 9. Remove the \[ and \] surrounding anything you do need.  Do not include the \( or \) in your final command.
-10. esptool\[.py\] -p \(PORT\)  --before default_reset --after hard_reset --chip esp32\[s3\] write_flash --flash_mode dio --flash_size detect --flash_freq 80m 0x0 \(location and filename of your downloaded Merged Bin\)
+10. esptool\[.py\] -p \(PORT\)  --before default-reset --after hard-reset --chip esp32\[s3\] write-flash --flash-mode dio --flash-size detect --flash-freq 80m 0x0 \(location and filename of your downloaded Merged Bin\)
 11. Once it flashes, V1 to V2 will reboot on their own, V3 requires releasing the top right button after holding both top buttons for ~5 seconds.
 
 **So, you're here and after doing the above 1 to 11, V1 to V2 won't reboot and the V3 resets to nothing:**
@@ -57,6 +57,6 @@
 6. Follow the instructions to use the esptool as in the previous above section at #4 to #9.
 7. Instead of the #10 command, use #9 below.  There are 4 files that require the path to be added if you're not at that location.
 8. Change \(path to file\) to the path and include the separator (\\ or \/) after the path for your OS.
-9. esptool\[.py\] --chip esp32\[s3\] --p \(PORT\) --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_size detect --flash_freq 80m 0x[100]0 \(path to file\)GSR.ino.bootloader.bin 0x8000 \(path to file\)GSR.ino.partitions.bin 0xe000 \(path to file\)boot_app0.bin 0x10000 \(path to file\)GSR.ino.esp32\[s3\].bin
+9. esptool\[.py\] --chip esp32\[s3\] --p \(PORT\) --before default-reset --after hard-reset write-flash -z --flash-mode dio --flash-size detect --flash-freq 80m 0x[100]0 \(path to file\)GSR.ino.bootloader.bin 0x8000 \(path to file\)GSR.ino.partitions.bin 0xe000 \(path to file\)boot_app0.bin 0x10000 \(path to file\)GSR.ino.esp32\[s3\].bin
 10. The [100] on #9, is to try it at 0x1000, if it does not work, try it at 0x0.
 11. Once it flashes fully, follow #11 above to when it should finish!  Remember, future bin files (OTA) can be uploaded directly to the Watchy via OTA Website.
