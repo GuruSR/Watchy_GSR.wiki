@@ -4,16 +4,18 @@
 
 This Watchy "face" contains the following hiearchy of options and settings:
 
-**Legend**:  **{}** items are defaults.
+**Legend**:<BR>&nbsp;&nbsp;
+  **{}** items are defaults.<BR>&nbsp;&nbsp;
+  **<See #>** are Notes below the Menu Menu information.
 
 | Menu            | Sub-Menu Item  | Function Description |
 | --------------: | ------------------ | -------------------- |
 | **Steps**        | Reset Time         | Reset Steps ... Use Menu information for more help. MENU past to next entry. |
-| **Alarms**       | Alarms #           |  HH:MM -> Full -> Days + Repeat + Active settings [^4] |
+| **Alarms**       | Alarms #           |  HH:MM -> Full -> Days + Repeat + Active settings  **<See 4>** |
 |                 | Tone Repeats       |  **{Full}** repeats.  Allows you to reduce the amount of alarm tones that repeat (80%-20% in 20% increments).  Resets the tone repeats for all alarms when you change this. |
 | **Timers**       | Countdown Timer    | HH:MM:SS -> On/**{Off}** |
 |                 | Countdown Settings | **{Once}**/Repeat -> {Full} (Full, see Tone Repeats above for information).  Any changes to these reset the above Timer.|
-|                 | Elapsed Time       | HH:MM On/**{Off}** [^6] |
+|                 | Elapsed Time       | HH:MM On/**{Off}**  **<See 6>** |
 | **Options**      | Watch Style        | Choose between "Classic GSR", "Ballsy" and "LCD" styles.  (Overrides can change this.) |
 |                 | Display Style      | **{Light}** or Dark mode. |
 |                 | Border Mode        | Border around the display:  **{Light}** (White) or Dark (Black). |
@@ -23,16 +25,16 @@ This Watchy "face" contains the following hiearchy of options and settings:
 |                 | Time Mode          | **{AM/PM}** or 24 Hour mode of time display. |
 |                 | Feedback           | **{Enable}** or Disable haptic feedback on button presses (during use). |
 |                 | Turbo Time         | How many seconds Watchy stays active after your last button press before sleeping. |
-|                 | Screen Off         | **{Disabled}**, "Always", "Bed Time" [^5], "Double Tap On", "Double Tap Only".  Screen Blanking (which updates the display every 30mins, battery savings). |
-|                 | Performance        | Offers **{Turbo}**, Normal and Battery Saving [^2] options, reduces responsiveness as you go away from Turbo. |
+|                 | Screen Off         | **{Disabled}**, "Always", "Bed Time" **<See 5>**, "Double Tap On", "Double Tap Only".  Screen Blanking (which updates the display every 30mins, battery savings). |
+|                 | Performance        | Offers **{Turbo}**, Normal and Battery Saving **<See 2>** options, reduces responsiveness as you go away from Turbo. |
 |                 | Information        | Shows the current Watchy_GSR Version and current Battery Voltage when you press "MENU". |
 | **Troubleshoot** |                    | See Menu below for more information. |
 |                 | WiFi Tx Power      | Allows the user to lower the default WiFi Transmission Power to save battery life during WiFi operations. |
-|                 | Sync Watchy        | Sync Watchy RTC by Time, TimeZone, TimeZone & Time, NTP Auto Sync (HH:MM) + Day of Week in next menu. |
+|                 | Sync Watchy        | Sync Watchy RTC by Time, TimeZone, TimeZone & Time, NTP Auto Sync (HH:MM) + Day of Week in next menu, when Charging. |
 |                 | Weather Settings   | (Only visible if Watchface asks for Weather) Set the interval between Weather requests, set the weather scale. |
 |                 | Watchy Connect     | Used to give the WiFi "X" credentials to Watchy.  "X" WiFi is the last "good" connected WiFi. "BACK" to immediately exit. |
 |                 | OTA Update         | Used with Arduino (and platformio) to upload a compile to Watchy via WiFi.  (ESCAPE by holding "BACK" for 10 seconds.) |
-|                 | OTA Website        | Website offers Backup & Restore of Settings, WiFi AP Settings and WiFi OTA upload of a bin file and OpenWeatherMap API Key setting.  (ESCAPE by holding "BACK" for 10 seconds.) |
+|                 | OTA Website        | Website offers Backup & Restore of Settings, WiFi AP Settings and WiFi OTA upload of a bin file and Weather settings.  (ESCAPE by holding "BACK" for 10+ seconds.) |
 
 | Menu              | Sub-Menu Item             | Function Description |
 |-----------------: | ------------------------- | -------------------- |
@@ -40,15 +42,25 @@ This Watchy "face" contains the following hiearchy of options and settings:
 |                   | **Watchy Reboot**         | Reboot the Watchy in the event something stops working. |
 |                   | **Edit RTC**              | Allows you to edit and change the Drift Value on either internal or external RTC.  See Menu below for more information. |
 |                   | **Battery Error**         | Lets you set a 0.01 to 0.1+ on the Low Battery levels to ensure the indicators show up on your specific battery. |
-|                   | **Storage Settings**      | Allows you to disable Non-Volatile Storage of settings for this Watchy face (or re-enable them). [^3] |
+|                   | **Storage Settings**      | Allows you to disable Non-Volatile Storage of settings for this Watchy face (or re-enable them). **<See 3>** |
   
 | Menu              | Sub-Menu Item             | Function Description |
 |-----------------: | ------------------------- | -------------------- |
-| **Edit RTC**      | **Edit RTC**              | Edit the time to be current (if you plan to start/end a Drift Calculation) or pass by using MENU. |
-|                   | **Use ESP32 RTC           | Toggle to use the internal ESP32(S3) RTC instead of an External.  For the V3 Watchy, this will show `Locked`. |
+| **Edit RTC**      | **Edit RTC**              | Pick **{Automatic}** or Manual Drift calculation mode and/or MENU to be able to Edit the time to be current (if you plan to start/end a Drift Calculation in Manual mode) or pass by using MENU.  Can also adjust the drift value once set. |
+|                   | **Use ESP32 RTC**         | Toggle to use the internal ESP32(S3) RTC instead of an External.  For the V3 Watchy, this will show `Locked`. |
 |   (Conditional)   | **Drift Management**      | Once Drift Calculation has completed, this will list the Drift Value.  Pressing MENU will let you edit the Drift Value. |
-|                   | **Drift Management**      | Will list Drift Begin or Drift Calculate, MENU to proceed on whichever option is present only after correctly changing the time using Edit RTC. [^1] |
+|                   | **Drift Management**      | Will list Drift Begin or Drift Calculate, MENU to proceed on whichever option is present only after correctly changing the time using Edit RTC. **<See 1>** |
 
+
+
+# Menu Notes:
+
+**1**:  Be sure to read SmallRTC's [Drift Management documentation](https://github.com/GuruSR/SmallRTC/blob/master/Drift%20Calculation.md) on how this works.<BR>
+**2**:  "Battery Saving" is forced on when the battery goes below the low battery level.<BR>
+**3**:  Disabling Non-Volatile Storage will ask for you to select you want to proceed, if you proceed the NVS will have the settings removed, Watchy will reboot and will continue to not store any settings in the NVS.<BR>
+**4**:  With the invention of SmallRTC's atMinuteWake, all Screen Blanking will now use atMinuteWake for on the hour (0 minute) and 30 minutes past the hour, Alarms will now *WORK* in all Screen Blanking modes and will properly fire.  SmallRTC's atMinuteWake will cause the Watchy to only wake 2 (plus Alarms/Countdown Timer) times an hour, massively reducing battery usage.<BR>
+**5**:  Double Tap works while in Bed Time, as do the buttons.<BR>
+**6**:  If using Screen Blanking and the screen blanks during the Countdown Timer, it will wake the previous minute before it is about to finish and will remain in Active Mode until it does to help save battery.
 
 ## Button usage:
 
@@ -65,7 +77,7 @@ This Watchy "face" contains the following hiearchy of options and settings:
 
 ## ALARMS:  (WHITE settings means "ON", Black is "OFF")
 
-- Alarms allow HH:MM setting [^4]
+- Alarms allow HH:MM setting **<See 4>**
 - Tone Repeats are custom per Alarm but are reset to the value you use in Tone Repeats.
 - All days of the week can be toggled On/**{Off}**.  White days are the only active days.
 - Repeat offers to repeat the choices.  If Repeat is **{off}**, day will go Black.
@@ -73,7 +85,7 @@ This Watchy "face" contains the following hiearchy of options and settings:
 
 ## TIMERS:
 
-- Countdown Timer will count down from the HH:MM:SS you set.  On/Off will reset the HH:MM when pressed. [^6]
+- Countdown Timer will count down from the HH:MM:SS you set.  On/Off will reset the HH:MM when pressed. **<See 6>**
 - Elapsed Timer will count up when started (On) and will stop **{Off}** when stopped.  Starting again resets to 00:00:00.
 
 ## ALARMS & COUNTDOWN TIMER PULSES:
@@ -119,10 +131,3 @@ WiFi will require the Performance to boost to Turbo during it's usage, limit usa
 WiFi entries can be edited from Watchy's Options -> OTA Website, surf to the Watchy in a browser and select "Edit Additional WiFi Access Points".  When they are correct, click "Store".  The "?" at the end of each password, lets you toggle the *'s on/off.
 
 WiFi options in the Options menu will not be available if the low battery indicator is on.
-
-[^1]:  Be sure to read SmallRTC's [Drift Management documentation](https://github.com/GuruSR/SmallRTC/blob/master/Drift%20Calculation.md) on how this works.
-[^2]:  "Battery Saving" is forced on when the battery goes below the low battery level.
-[^3]:  Disabling Non-Volatile Storage will ask for you to select you want to proceed, if you proceed the NVS will have the settings removed, Watchy will reboot and will continue to not store any settings in the NVS.
-[^4]:  With the invention of SmallRTC's atMinuteWake, all Screen Blanking will now use atMinuteWake for on the hour (0 minute) and 30 minutes past the hour, Alarms will now *WORK* in all Screen Blanking modes and will properly fire.  SmallRTC's atMinuteWake will cause the Watchy to only wake 2 (plus Alarms/Countdown Timer) times an hour, massively reducing battery usage.
-[^5]:  Double Tap works while in Bed Time, as do the buttons.
-[^6]:  If using Screen Blanking and the screen blanks during the Countdown Timer, it will wake the previous minute before it is about to finish and will remain in Active Mode until it does to help save battery.
