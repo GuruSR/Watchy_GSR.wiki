@@ -1,6 +1,6 @@
 # **A simple yet pleasant looking Watchy Face, loaded with features**
 
-![Watchy GSR Face](/Images/Watchy_GSR.jpg)
+![Watchy GSR Face](https://github.com/GuruSR/Watchy_GSR/blob/1fdcc362e8887f1d085bc0763af3a46430fbbaef/Images/Watchy_GSR.jpg)
 
 This Watchy "face" contains the following hiearchy of options and settings:
 
@@ -8,7 +8,7 @@ This Watchy "face" contains the following hiearchy of options and settings:
 
 | Menu            | Sub-Menu Item  | Function Description |
 | --------------: | ------------------ | -------------------- |
-| **Steps**        | Reset Time         | Reset Steps ... Use Menu information for more help. |
+| **Steps**        | Reset Time         | Reset Steps ... Use Menu information for more help. MENU past to next entry. |
 | **Alarms**       | Alarms #           |  HH:MM -> Full -> Days + Repeat + Active settings [^4] |
 |                 | Tone Repeats       |  **{Full}** repeats.  Allows you to reduce the amount of alarm tones that repeat (80%-20% in 20% increments).  Resets the tone repeats for all alarms when you change this. |
 | **Timers**       | Countdown Timer    | HH:MM:SS -> On/**{Off}** |
