@@ -290,3 +290,9 @@
 - **FIX:**  Fix weather stale code to abide by current weather cycle duration.
 - **FIX:**  Clean up alarm task for better cancellation of alarm by editing it while it is active.
 - **FIX:**  Fix thread levels to just above idle for much better user experience.
+
+**Version 1.4.8:**
+- **FIX:**  WiFi getting stuck trying to connect in low battery situations.  Brownout detection was blocking activation.
+- **FIX:**  Button response with proper refresh speed + buffer, all Battery Power modes will behave the same, except low battery.
+- **ADD:**  4 more alarms (total of 8), new Alarms library with a feature rich set of commands, allowing (coming) app support.
+- **ADD:**  Ability to hide Alarm icons, specify the WiFi iconset to use, along with new request commands and a variety of new functions for Watchfaces.
