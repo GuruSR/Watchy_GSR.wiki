@@ -296,3 +296,7 @@
 - **FIX:**  Button response with proper refresh speed + buffer, all Battery Power modes will behave the same, except low battery.
 - **ADD:**  4 more alarms (total of 8), new Alarms library with a feature rich set of commands, allowing (coming) app support.
 - **ADD:**  Ability to hide Alarm icons, specify the WiFi iconset to use, along with new request commands and a variety of new functions for Watchfaces.
+
+**Version 1.4.8.1:  July 14, 2026**
+- **FIX:**  Fixed button debounce, should no longer cause grief as the setup was simplified.
+- **FIX:**  Fixed the missing cursor position in Elapsed Timer.
