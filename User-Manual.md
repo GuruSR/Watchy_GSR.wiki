@@ -2,6 +2,48 @@
 
 ![Watchy GSR Face](https://github.com/GuruSR/Watchy_GSR/blob/1fdcc362e8887f1d085bc0763af3a46430fbbaef/Images/Watchy_GSR.jpg)
 
+# FIRST TIME USAGE:
+
+## Menu Notes:
+
+**1**:  Be sure to read SmallRTC's [Drift Management documentation](https://github.com/GuruSR/SmallRTC/blob/master/Drift%20Calculation.md) on how this works.<BR>
+**2**:  "Battery Saving" is forced on when the battery goes below the low battery level.<BR>
+**3**:  Disabling Non-Volatile Storage will ask for you to select you want to proceed, if you proceed the NVS will have the settings removed, Watchy will reboot and will continue to not store any settings in the NVS.<BR>
+**4**:  With the invention of SmallRTC's atMinuteWake, all Screen Blanking will now use atMinuteWake for on the hour (0 minute) and 30 minutes past the hour, Alarms will now *WORK* in all Screen Blanking modes and will properly fire.  SmallRTC's atMinuteWake will cause the Watchy to only wake 2 (plus Alarms/Countdown Timer) times an hour, massively reducing battery usage.<BR>
+**5**:  Double Tap works while in Bed Time, as do the buttons.<BR>
+**6**:  If using Screen Blanking and the screen blanks during the Countdown Timer, it will wake the previous minute before it is about to finish and will remain in Active Mode until it does to help save battery.
+
+## Button usage:
+
+- "Menu" (SW1):  Activates/Toggles items, for Alarms, Timers and Step, advances forward where HH:MM:SS is shown.  In Turbo Time increases seconds.
+- "Back" (SW2):  Backs out of an item or backs up to previous section when in HH:MM:SS areas.
+-  "UP"  (SW3):  Moves menu selection up.  When inside HH:MM it increases selected value (these cycle if above max value).
+- "DOWN" (SW4):  Moves menu selection down.  When inside HH:MM it decrease selected value (these also cycle if below 0).
+
+## Getting Watchy Online:
+
+**(To connect to the Watchy to get it online, use a device without data or turn your data off, as most newer devices with data, will refuse to talk to a connection without internet when data is on.)**
+
+1.  Go into Options -> Watchy Connect -> MENU to Connect.
+2.  Connect to the Watchy Connect WiFi access point with your phone, laptop, computer, etc.  (No password, WiFi is OPEN, use Options -> WiFi Tx Power and lower to 7db before use for safety.)
+3.  Open a web browser and go to the IP address on the Watchy, once there you need to choose "Edit Additional WiFi Access Points".  `See WiFi USAGE for more.`
+4.  Add all of your known WiFi access point names and passwords in here and click Store.
+5.  Go to OTA Website and click MENU to get the Watchy to connect to your WiFi, it should if you entered the password correctly in 3, if not, repeat the process by using UP to get to Watchy Connect and pushing MENU and repeating from step 2.
+6.  (Optional) Restoring settings with Watchy Connect OR OTA Website, select "Backup & Restore Settings" if you have previous Watchy settings to restore, paste in the settings you had and click Store.
+7.  Hit the BACK button on the Watchy OR use the OTA Website's Exit to end the session.
+
+## WiFi USAGE:
+
+WiFi now has 10 entries (AP A to AP J), the most recent successfully connected AP is labelled "X".  See compilation for usage for making a default "X".
+
+WiFi will require the Performance to boost to Turbo during it's usage, limit usage to reduce battery drain.
+
+WiFi entries can be edited from Watchy's Options -> OTA Website, surf to the Watchy in a browser and select "Edit Additional WiFi Access Points".  When they are correct, click "Store".  The "?" at the end of each password, lets you toggle the *'s on/off.
+
+WiFi options in the Options menu will not be available if the low battery indicator is near to coming on or is on.
+
+# Watchy GSR Menu:
+
 This Watchy "face" contains the following hiearchy of options and settings:
 
 **Legend**:<BR>&nbsp;&nbsp;
@@ -50,47 +92,6 @@ This Watchy "face" contains the following hiearchy of options and settings:
 |                   | **Use ESP32 RTC**         | Toggle to use the internal ESP32(S3) RTC instead of an External.  For the V3 Watchy, this will show `Locked`. |
 |   (Conditional)   | **Drift Management**      | Once Drift Calculation has completed, this will list the Drift Value.  Pressing MENU will let you edit the Drift Value. |
 |                   | **Drift Management**      | Will list Drift Begin or Drift Calculate, MENU to proceed on whichever option is present only after correctly changing the time using Edit RTC. **<See 1>** |
-
-
-
-# FIRST TIME USAGE:
-
-**(To connect to the Watchy to get it online, use a device without data or turn your data off, as most newer devices with data, will refuse to talk to a connection without internet when data is on.)**
-
-1.  Go into Options -> Watchy Connect -> MENU to Connect.
-2.  Connect to the Watchy Connect WiFi access point with your phone, laptop, computer, etc.  (No password, WiFi is OPEN, use Options -> WiFi Tx Power and lower to 7db before use for safety.)
-3.  Open a web browser and go to the IP address on the Watchy, once there you need to choose "Edit Additional WiFi Access Points".  `See WiFi USAGE for more.`
-4.  Add all of your known WiFi access point names and passwords in here and click Store.
-5.  Go to OTA Website and click MENU to get the Watchy to connect to your WiFi, it should if you entered the password correctly in 3, if not, repeat the process by using UP to get to Watchy Connect and pushing MENU and repeating from step 2.
-6.  (Optional) Restoring settings with Watchy Connect OR OTA Website, select "Backup & Restore Settings" if you have previous Watchy settings to restore, paste in the settings you had and click Store.
-7.  Hit the BACK button on the Watchy OR use the OTA Website's Exit to end the session.
-
-## WiFi USAGE:
-
-WiFi now has 10 entries (AP A to AP J), the most recent successfully connected AP is labelled "X".  See compilation for usage for making a default "X".
-
-WiFi will require the Performance to boost to Turbo during it's usage, limit usage to reduce battery drain.
-
-WiFi entries can be edited from Watchy's Options -> OTA Website, surf to the Watchy in a browser and select "Edit Additional WiFi Access Points".  When they are correct, click "Store".  The "?" at the end of each password, lets you toggle the *'s on/off.
-
-WiFi options in the Options menu will not be available if the low battery indicator is near to coming on or is on.
-
-
-# Menu Notes:
-
-**1**:  Be sure to read SmallRTC's [Drift Management documentation](https://github.com/GuruSR/SmallRTC/blob/master/Drift%20Calculation.md) on how this works.<BR>
-**2**:  "Battery Saving" is forced on when the battery goes below the low battery level.<BR>
-**3**:  Disabling Non-Volatile Storage will ask for you to select you want to proceed, if you proceed the NVS will have the settings removed, Watchy will reboot and will continue to not store any settings in the NVS.<BR>
-**4**:  With the invention of SmallRTC's atMinuteWake, all Screen Blanking will now use atMinuteWake for on the hour (0 minute) and 30 minutes past the hour, Alarms will now *WORK* in all Screen Blanking modes and will properly fire.  SmallRTC's atMinuteWake will cause the Watchy to only wake 2 (plus Alarms/Countdown Timer) times an hour, massively reducing battery usage.<BR>
-**5**:  Double Tap works while in Bed Time, as do the buttons.<BR>
-**6**:  If using Screen Blanking and the screen blanks during the Countdown Timer, it will wake the previous minute before it is about to finish and will remain in Active Mode until it does to help save battery.
-
-## Button usage:
-
-- "Menu" (SW1):  Activates/Toggles items, for Alarms, Timers and Step, advances forward where HH:MM:SS is shown.  In Turbo Time increases seconds.
-- "Back" (SW2):  Backs out of an item or backs up to previous section when in HH:MM:SS areas.
--  "UP"  (SW3):  Moves menu selection up.  When inside HH:MM it increases selected value (these cycle if above max value).
-- "DOWN" (SW4):  Moves menu selection down.  When inside HH:MM it decrease selected value (these also cycle if below 0).
 
 ## STEPS:
 
