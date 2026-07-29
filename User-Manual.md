@@ -53,6 +53,29 @@ This Watchy "face" contains the following hiearchy of options and settings:
 
 
 
+# FIRST TIME USAGE:
+
+**(To connect to the Watchy to get it online, use a device without data or turn your data off, as most newer devices with data, will refuse to talk to a connection without internet when data is on.)**
+
+1.  Go into Options -> Watchy Connect -> MENU to Connect.
+2.  Connect to the Watchy Connect WiFi access point with your phone, laptop, computer, etc.  (No password, WiFi is OPEN, use Options -> WiFi Tx Power and lower to 7db before use for safety.)
+3.  Open a web browser and go to the IP address on the Watchy, once there you need to choose "Edit Additional WiFi Access Points".  `See WiFi USAGE for more.`
+4.  Add all of your known WiFi access point names and passwords in here and click Store.
+5.  Go to OTA Website and click MENU to get the Watchy to connect to your WiFi, it should if you entered the password correctly in 3, if not, repeat the process by using UP to get to Watchy Connect and pushing MENU and repeating from step 2.
+6.  (Optional) Restoring settings with Watchy Connect OR OTA Website, select "Backup & Restore Settings" if you have previous Watchy settings to restore, paste in the settings you had and click Store.
+7.  Hit the BACK button on the Watchy OR use the OTA Website's Exit to end the session.
+
+## WiFi USAGE:
+
+WiFi now has 10 entries (AP A to AP J), the most recent successfully connected AP is labelled "X".  See compilation for usage for making a default "X".
+
+WiFi will require the Performance to boost to Turbo during it's usage, limit usage to reduce battery drain.
+
+WiFi entries can be edited from Watchy's Options -> OTA Website, surf to the Watchy in a browser and select "Edit Additional WiFi Access Points".  When they are correct, click "Store".  The "?" at the end of each password, lets you toggle the *'s on/off.
+
+WiFi options in the Options menu will not be available if the low battery indicator is near to coming on or is on.
+
+
 # Menu Notes:
 
 **1**:  Be sure to read SmallRTC's [Drift Management documentation](https://github.com/GuruSR/SmallRTC/blob/master/Drift%20Calculation.md) on how this works.<BR>
@@ -111,23 +134,3 @@ These will cycle in a loop from ALARM 1 to COUNTDOWN playing their tones until t
 7.  If Turbo Time is set longer than "Screen Auto-Off", Turbo Time will still be active and buttons will react as normal with respect to Screen Blanking.
 8.  "Double Tap On" will allow buttons to turn the screen on or a double tap on the device.
 9.  "Double Tap Only" will only allow a double tap to turn the screen on, only then will buttons work.  "Screen Auto-Off" will default to 2 seconds if off.
-
-## FIRST TIME USAGE:
-
-1.  Go into Options -> Watchy Connect -> MENU to Connect.
-2.  Connect to the Watchy Connect WiFi access point with your phone, laptop, computer, etc.  (No password, WiFi is OPEN, use Options -> WiFi Tx Power and lower to 7db before use for safety.)
-3.  Open a web browser and go to the IP address on the Watchy, once there you need to choose "Edit Additional WiFi Access Points".  `See WiFi USAGE for more.`
-4.  Add all of your known WiFi access point names and passwords in here and click Store.
-5.  Go to OTA Website and click MENU to get the Watchy to connect to your WiFi, it should if you entered the password correctly in 3, if not, repeat the process by using UP to get to Watchy Connect and pushing MENU and repeating from step 2.
-6.  (Optional) Restoring settings with Watchy Connect OR OTA Website, select "Backup & Restore Settings" if you have previous Watchy settings to restore, paste in the settings you had and click Store.
-7.  Hit the BACK button on the Watchy OR use the OTA Website's Exit to end the session.
-
-## WiFi USAGE:
-
-WiFi now has 10 entries (AP A to AP J), the most recent successfully connected AP is labelled "X".  See compilation for usage for making a default "X".
-
-WiFi will require the Performance to boost to Turbo during it's usage, limit usage to reduce battery drain.
-
-WiFi entries can be edited from Watchy's Options -> OTA Website, surf to the Watchy in a browser and select "Edit Additional WiFi Access Points".  When they are correct, click "Store".  The "?" at the end of each password, lets you toggle the *'s on/off.
-
-WiFi options in the Options menu will not be available if the low battery indicator is on.
